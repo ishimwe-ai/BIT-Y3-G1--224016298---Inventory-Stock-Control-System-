@@ -75,6 +75,29 @@ Failure path css: <img width="866" height="502" alt="FAILURE PATH (3)" src="http
 
 Failure path css:<img width="854" height="494" alt="FAILURE PATH (4)" src="https://github.com/user-attachments/assets/f0657090-5556-4e13-bf66-46ecc84356c6" />
 
+failure path af sign in :<img width="887" height="506" alt="FAILURE PATH" src="https://github.com/user-attachments/assets/ce7dfd6d-a0f1-4e70-80c3-2b05978ffdec" />
+
+happy path of register:<img width="893" height="505" alt="HAPPY PATH (2)" src="https://github.com/user-attachments/assets/180f8250-1646-4d90-aea8-a72854bfb3b2" />
+
+
+happy path of stock in movement:<img width="880" height="484" alt="HAPPY PATH (3)" src="https://github.com/user-attachments/assets/5120eab2-992f-4f9d-bcf9-df00fb9a6a02" />
+
+
+happy path of stock out movement:<img width="873" height="496" alt="HAPPY PATH (4)" src="https://github.com/user-attachments/assets/31a05960-b464-4968-a1fc-6b34b675e7c9" />
+
+happy path of stock movement update:<img width="882" height="488" alt="HAPPY PATH (5)" src="https://github.com/user-attachments/assets/e9fb7470-c0de-4359-a3f0-e683a2162056" />
+
+happy path of sign in:<img width="905" height="463" alt="HAPPY PATH" src="https://github.com/user-attachments/assets/5ea5c4ba-63be-4a42-b6d9-8c8508b87592" />
+
+
+
+
+
+
+
+
+
+
 
 
 
