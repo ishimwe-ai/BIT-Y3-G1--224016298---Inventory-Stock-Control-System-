@@ -66,3 +66,16 @@ The public Home, About, and Contact pages introduce the project and link to sign
 ## Project Structure
 
 The implementation follows the requested MVC layout. Existing nested view folders and controller/model folders remain the main working code; flat view wrappers and public asset aliases are compatibility entry points.
+
+
+HAPPY PATH AND FAILURE PATH 
+Failure path of db :<img width="886" height="479" alt="FAILURE PATH (2)" src="https://github.com/user-attachments/assets/0ad4481e-306a-41cb-902d-8a4d7778357e" />
+
+Failure path css: <img width="866" height="502" alt="FAILURE PATH (3)" src="https://github.com/user-attachments/assets/6c974159-5a26-4700-9d0f-4c84cf58ee78" />
+
+Failure path css:<img width="854" height="494" alt="FAILURE PATH (4)" src="https://github.com/user-attachments/assets/f0657090-5556-4e13-bf66-46ecc84356c6" />
+
+
+
+
+
